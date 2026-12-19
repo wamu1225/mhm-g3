@@ -81,7 +81,7 @@ export const ExamGuide: React.FC = () => (
 
         <h4 style={{ color: 'var(--primary)', marginBottom: '0.5rem' }}>③ セルフケアの重要性</h4>
         <p style={{ marginBottom: '1rem' }}>
-          労働契約法における「安全配慮義務」（企業側）と「自己保健義務」（労働者側）。この対となる義務の理解がセルフケアの実践を倫理的に正当化します。
+          労働契約法第5条の「安全配慮義務」（企業側）と、労働契約の信義則などから導かれる「自己保健義務」（労働者側）。この対となる義務の理解がセルフケアの実践を倫理的に正当化します。
         </p>
 
         <h4 style={{ color: 'var(--primary)', marginBottom: '0.5rem' }}>④ ストレスへの気づき方</h4>
@@ -174,7 +174,7 @@ export const ExamGuide: React.FC = () => (
             <tr style={{ borderBottom: '1px solid #e2e8f0', background: '#fffbeb' }}>
               <td style={{ padding: '0.75rem', fontWeight: 'bold', color: '#b45309' }}>50人以上</td>
               <td style={{ padding: '0.75rem' }}>ストレスチェック義務・産業医選任義務の規模基準</td>
-              <td style={{ padding: '0.75rem', color: '#6b7280' }}>労働安全衛生法。50人未満は努力義務</td>
+              <td style={{ padding: '0.75rem', color: '#6b7280' }}>労働安全衛生法。ストレスチェックは50人未満は現在は努力義務で、2028年4月1日から義務化</td>
             </tr>
             <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
               <td style={{ padding: '0.75rem', fontWeight: 'bold', color: '#b45309' }}>年1回</td>
@@ -199,7 +199,7 @@ export const ExamGuide: React.FC = () => (
             <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
               <td style={{ padding: '0.75rem', fontWeight: 'bold', color: '#b45309' }}>6時間以上</td>
               <td style={{ padding: '0.75rem' }}>成人の睡眠時間の目安</td>
-              <td style={{ padding: '0.75rem', color: '#6b7280' }}>厚生労働省の睡眠指針</td>
+              <td style={{ padding: '0.75rem', color: '#6b7280' }}>厚生労働省「健康づくりのための睡眠ガイド2023」</td>
             </tr>
             <tr style={{ borderBottom: '1px solid #e2e8f0', background: '#fffbeb' }}>
               <td style={{ padding: '0.75rem', fontWeight: 'bold', color: '#b45309' }}>3ヶ月以内</td>
@@ -217,8 +217,8 @@ export const ExamGuide: React.FC = () => (
               <td style={{ padding: '0.75rem', color: '#6b7280' }}>短縮版は23項目。ストレスチェックで標準使用</td>
             </tr>
             <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-              <td style={{ padding: '0.75rem', fontWeight: 'bold', color: '#b45309' }}>2000年策定・2006/2015年改正</td>
-              <td style={{ padding: '0.75rem' }}>「労働者の心の健康の保持増進のための指針」（4つのケアの根拠）</td>
+              <td style={{ padding: '0.75rem', fontWeight: 'bold', color: '#b45309' }}>2006年策定・2015年改正</td>
+              <td style={{ padding: '0.75rem' }}>「労働者の心の健康の保持増進のための指針」（4つのケアの根拠。前身は2000年の指針）</td>
               <td style={{ padding: '0.75rem', color: '#6b7280' }}>厚生労働省</td>
             </tr>
             <tr style={{ background: '#fffbeb' }}>
