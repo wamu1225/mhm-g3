@@ -463,7 +463,7 @@ ${glossaryTermsHtml}
       '@type': 'FAQPage',
       'mainEntity': [
         { '@type': 'Question', 'name': 'メンタルヘルスマネジメント検定Ⅲ種の試験時間は何分ですか？', 'acceptedAnswer': { '@type': 'Answer', 'text': '試験時間は120分です。マークシート方式で4択50問が出題されます。' } },
-        { '@type': 'Question', 'name': 'メンタルヘルスマネジメント検定Ⅲ種の合格基準は何点ですか？', 'acceptedAnswer': { '@type': 'Answer', 'text': '100点満点中70点以上が合格基準です。合格率は約70〜80%と比較的高い水準です。' } },
+        { '@type': 'Question', 'name': 'メンタルヘルスマネジメント検定Ⅲ種の合格基準は何点ですか？', 'acceptedAnswer': { '@type': 'Answer', 'text': '100点満点中70点以上が合格基準です。大阪商工会議所の公表値では、直近5回の合格率は約59〜78%です。' } },
         { '@type': 'Question', 'name': 'ストレスチェック制度が義務となる事業場の規模は？', 'acceptedAnswer': { '@type': 'Answer', 'text': '常時50人以上の労働者を使用する事業場では、年1回のストレスチェックが義務付けられています（2015年施行）。50人未満は努力義務です。' } },
         { '@type': 'Question', 'name': '職業性ストレス簡易調査票の標準版は何項目ですか？', 'acceptedAnswer': { '@type': 'Answer', 'text': '標準版は57項目です。短縮版は23項目で、ストレスチェック制度で広く使用されています。' } },
         { '@type': 'Question', 'name': '長時間労働者への医師面接指導が義務となる時間外労働の基準は？', 'acceptedAnswer': { '@type': 'Answer', 'text': '月80時間超の時間外労働（本人の申し出あり）で面接指導が義務となります。研究開発業務等では月100時間超で申し出なしに義務となります。' } },
@@ -486,7 +486,7 @@ ${glossaryTermsHtml}
       <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:8px 12px;font-weight:700">問題数</td><td style="padding:8px 12px">${EXAM_CONFIG.questionCount}</td><td style="padding:8px 12px;color:#444">全問必答</td></tr>
       <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:8px 12px;font-weight:700">合格基準</td><td style="padding:8px 12px">${EXAM_CONFIG.passingScoreLabel}</td><td style="padding:8px 12px;color:#444">絶対評価（他者の成績に依存しない）</td></tr>
       <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:8px 12px;font-weight:700">実施時期</td><td style="padding:8px 12px">${EXAM_CONFIG.schedule}</td><td style="padding:8px 12px;color:#444">申込は試験の約2ヶ月前から</td></tr>
-      <tr><td style="padding:8px 12px;font-weight:700">合格率</td><td style="padding:8px 12px">約65〜78%（回により変動）</td><td style="padding:8px 12px;color:#444">直近5回（2024年3月〜2026年3月）の実測：69.7%、65.1%、77.8%、74.3%、72.1%</td></tr>
+      <tr><td style="padding:8px 12px;font-weight:700">合格率</td><td style="padding:8px 12px">約59〜78%（回により変動）</td><td style="padding:8px 12px;color:#444">大阪商工会議所の公表値で、直近5回（2024年11月〜2026年11月）は新しい順に58.8%、69.7%、65.1%、77.8%、74.3%</td></tr>
     </tbody>
   </table>
 
