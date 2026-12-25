@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://study-apps.com/mhm-g3/sitemap.xml
